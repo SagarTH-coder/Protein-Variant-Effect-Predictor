@@ -1,6 +1,6 @@
 """
 HTTP worker entrypoint — the *push* transport, used in production.
-
+So this is the protein variant effect predictor
 Cloud Run only allocates CPU while a request is in flight, and only keeps
 an instance alive while it has work. A pull-based worker (ARQ polling
 Redis) therefore cannot scale to zero: there is no request to scale on,
